@@ -4,6 +4,9 @@
 > [!TIP]
 > For any commercial and enterprise-ready scheduling infrastructure, use Cal.com, not Cal.diy; hosted by us or get invited to on-prem enterprise access here: <a href="https://cal.com/sales">https://cal.com/sales</a>
 
+> [!NOTE]
+> This is a personal fork of [calcom/cal.diy](https://github.com/calcom/cal.diy), deployed on Vercel with a Supabase PostgreSQL database. See [docs/self-hosting-supabase-vercel.md](./docs/self-hosting-supabase-vercel.md) for the setup used here.
+
 <!-- PROJECT LOGO -->
 <p align="center">
   <a href="https://github.com/calcom/cal.diy">
@@ -638,6 +641,8 @@ You can deploy Cal.diy on [Railway](https://railway.app). The team at Railway al
 You can deploy Cal.diy on [Northflank](https://northflank.com). The team at Northflank also have a [detailed blog post](https://northflank.com/guides/deploy-calcom-with-northflank) on deploying on their platform.
 
 ### Vercel
+
+Using Supabase as the database? Follow [docs/self-hosting-supabase-vercel.md](./docs/self-hosting-supabase-vercel.md).
 
 Currently Vercel Pro Plan is required to be able to Deploy this application with Vercel, due to limitations on the number of serverless functions on the free plan.
 
