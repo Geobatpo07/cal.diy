@@ -155,7 +155,7 @@ The Hobby plan only accepts cron jobs that run at most once per day: a more freq
 
 | Route | Method | Accepted credentials |
 | --- | --- | --- |
-| `/api/tasks/cron` | GET, POST | `Authorization: Bearer <CRON_SECRET>` |
+| `/api/tasks/cron` | GET | `Authorization: Bearer <CRON_SECRET>` |
 | `/api/tasks/cleanup` | GET | `Authorization: Bearer <CRON_SECRET>` |
 | `/api/cron/calendar-subscriptions` | GET | `CRON_API_KEY` or `Bearer <CRON_SECRET>` (*) |
 | `/api/cron/calendar-subscriptions-cleanup` | GET | `CRON_API_KEY` or `Bearer <CRON_SECRET>` (*) |
